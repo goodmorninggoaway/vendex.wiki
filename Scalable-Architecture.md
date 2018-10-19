@@ -1,15 +1,15 @@
 # Why
 This was initially started 1) to prove that the concept can work to support a single congregation and 2) to spend the least amount of time and resources possible in order to avoid taking time from "the more important things".
-We are approaching a point where we need
+We are approaching a point where we need to:
 1. support more congregations without hands on support
 1. get proper logging and history tracking
-1. abstract the dependency on Google Maps due to it's high cost
+1. abstract the dependency on Google Maps due to its high cost
 1. support more sources and targets than just Territory Helper and Alba
-1. simplify the ui code (it started as server-generated HTML, then server generated SPA-per-page) to an single SPA
+1. simplify the UI code (it started as server-generated HTML, then server generated SPA-per-page) to an single SPA
 1. include testability and tests as first class citizens
 1. keep the cost low, currently $9/month on Heroku
 1. include documentation/contextual help
-1. come up with a better name
+1. come up with a better name and website. I own publicwitnessassistant.com but that name doesn't match.
 1. make it easy for other devs to contribute (such as support for other formats)
 
 All this should be done without losing any functionality.
