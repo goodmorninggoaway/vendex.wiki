@@ -36,6 +36,6 @@ All this should be done without losing any functionality.
 1. **React + Material UI + MS Fabric + SPA per page --> React + Grommet 2 + SPA** because [Grommet](https://v2.grommet.io/) contains basically everything needed so new devs can quickly get going. Also replace the multi-page mashup and get rid of pointless APIs and plumbing code.
 
 # Next Steps
-[ ] Evaluate tech stack and implementation effort . 
-[ ] Scope work and split between us; maybe add another person from the other team is the other project falls through?  
+- Evaluate tech stack and implementation effort.
+- Scope work and split between us; maybe add another person from the other team is the other project falls through?
 
