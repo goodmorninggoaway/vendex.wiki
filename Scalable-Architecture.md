@@ -27,6 +27,7 @@ All this should be done without losing any functionality.
    1. Add/Remove congregations
    1. Invite new congregation
 
+[Kafka-based Event Stream Diagram](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1vbNR4maO7A-5dIvkuCvK4ozCA0xWcF5I)
 
 # Tech Stack Changes
 1. **postgres --> MongoDB or other document store** since the only reason for postgres was the geospatial function support, which [mongo](https://docs.mongodb.com/manual/reference/operator/query-geospatial/) now supports. A document store can support most persistence needs.
